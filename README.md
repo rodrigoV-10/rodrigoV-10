@@ -20,6 +20,7 @@ My next goal is to learn Python, prepare for my artificial intelligence course a
 
 <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/Oracle%20PL%2FSQL-C74634?style=flat-square" alt="Oracle PL/SQL" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 
 **Development environment**
 
