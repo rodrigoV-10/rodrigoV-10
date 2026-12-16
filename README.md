@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-animated.svg" alt="Rodrigo Maco — Informatics Engineering Student at PUCP" width="100%" />
+  <img src="./assets/banner-night.svg" alt="Rodrigo Maco — Informatics Engineering Student at PUCP" width="100%" />
 </p>
 
 ## About me
